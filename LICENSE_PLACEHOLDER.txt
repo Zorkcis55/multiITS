@@ -1,0 +1,6 @@
+Choose and add a license before uploading publicly.
+
+Common choices:
+- MIT License: permissive; allows reuse with attribution.
+- GPL-3: requires derivative code to remain open-source under GPL.
+- CC-BY 4.0: often used for documentation and non-code materials.
